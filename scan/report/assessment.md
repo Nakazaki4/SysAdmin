@@ -1,13 +1,12 @@
 # Security assessment — lab network with Juice Shop
 
-**Assessor:** Nakazaki
+**Assessor:** aboudchar
 **Date:** 2026-11-13
 **Scope:** The three-VM lab defined by `Vagrantfile` — one gateway bridging two
 isolated subnets (A: `10.10.10.0/24`, B: `10.10.20.0/24`), one DHCP client on
 subnet A (`clientA`), one web-service host on subnet B (`clientB`) running
 OWASP Juice Shop behind the gateway.
-**Vantage point:** an outsider with L2 access to subnet A and no credentials —
-i.e. a shell on `clientA`, nothing else.
+**Vantage point:** an outsider with L2 access to subnet A and no credentials.
 
 ---
 

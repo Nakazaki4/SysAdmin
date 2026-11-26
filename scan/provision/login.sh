@@ -48,6 +48,6 @@ sudo chmod 0440 /etc/sudoers.d/admin /etc/sudoers.d/docker-clean
 sudo visudo -c
 
 ## SSH key directory for admin1 (authorized_keys written per-host in Vagrantfile)
-sudo install -d -m 0700 -o admin1 -g admin1 /home/admin1/.ssh
-sudo install -m 0600 -o admin1 -g admin1 \
+sudo install -d -m 0700 -o admin1 -g admin /home/admin1/.ssh
+sudo install -m 0600 -o admin1 -g admin \
   /vagrant/remote_machines_ed25519.pub /home/admin1/.ssh/authorized_keys

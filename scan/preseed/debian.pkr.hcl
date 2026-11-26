@@ -13,8 +13,8 @@ packer {
 
 source "virtualbox-iso" "debian" {
   guest_os_type = "Debian_64"
-  iso_url       = "/home/nakazaki/Downloads/debian-13.7.0-amd64-netinst.iso"
-  iso_checksum  = "sha256:a7ef94ac2fb9a7fec454552abd629b7cc9d5155c886165a45649f5ce6167e355"
+  iso_url       = "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+  iso_checksum  = "825d85a068532854f81c2d99a1890d8dfa969beeafd2ace976d86fb22ca5a3b0e4012f8b681682e668db3b883bd5f4e3dcdbdb2685f945a27aef0230558eaadb"
 
   disk_size = 15360   # MB
   memory    = 1024
